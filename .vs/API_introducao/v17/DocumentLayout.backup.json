@@ -1,0 +1,160 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\2024202060021\\source\\repos\\API_introducao\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1899D3C6-46CA-4FF9-8D97-59DA06E29486}|API_introducao\\API_introducao.csproj|c:\\users\\2024202060021\\source\\repos\\api_introducao\\api_introducao\\controllers\\planocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1899D3C6-46CA-4FF9-8D97-59DA06E29486}|API_introducao\\API_introducao.csproj|solutionrelative:api_introducao\\controllers\\planocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1899D3C6-46CA-4FF9-8D97-59DA06E29486}|API_introducao\\API_introducao.csproj|c:\\users\\2024202060021\\source\\repos\\api_introducao\\api_introducao\\controllers\\exerciciocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1899D3C6-46CA-4FF9-8D97-59DA06E29486}|API_introducao\\API_introducao.csproj|solutionrelative:api_introducao\\controllers\\exerciciocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1899D3C6-46CA-4FF9-8D97-59DA06E29486}|API_introducao\\API_introducao.csproj|c:\\users\\2024202060021\\source\\repos\\api_introducao\\api_introducao\\models\\exercicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1899D3C6-46CA-4FF9-8D97-59DA06E29486}|API_introducao\\API_introducao.csproj|solutionrelative:api_introducao\\models\\exercicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1899D3C6-46CA-4FF9-8D97-59DA06E29486}|API_introducao\\API_introducao.csproj|c:\\users\\2024202060021\\source\\repos\\api_introducao\\api_introducao\\models\\plano.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1899D3C6-46CA-4FF9-8D97-59DA06E29486}|API_introducao\\API_introducao.csproj|solutionrelative:api_introducao\\models\\plano.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1899D3C6-46CA-4FF9-8D97-59DA06E29486}|API_introducao\\API_introducao.csproj|c:\\users\\2024202060021\\source\\repos\\api_introducao\\api_introducao\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1899D3C6-46CA-4FF9-8D97-59DA06E29486}|API_introducao\\API_introducao.csproj|solutionrelative:api_introducao\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1899D3C6-46CA-4FF9-8D97-59DA06E29486}|API_introducao\\API_introducao.csproj|c:\\users\\2024202060021\\source\\repos\\api_introducao\\api_introducao\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1899D3C6-46CA-4FF9-8D97-59DA06E29486}|API_introducao\\API_introducao.csproj|solutionrelative:api_introducao\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1899D3C6-46CA-4FF9-8D97-59DA06E29486}|API_introducao\\API_introducao.csproj|c:\\users\\2024202060021\\source\\repos\\api_introducao\\api_introducao\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1899D3C6-46CA-4FF9-8D97-59DA06E29486}|API_introducao\\API_introducao.csproj|solutionrelative:api_introducao\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1899D3C6-46CA-4FF9-8D97-59DA06E29486}|API_introducao\\API_introducao.csproj|c:\\users\\2024202060021\\source\\repos\\api_introducao\\api_introducao\\api_introducao.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{1899D3C6-46CA-4FF9-8D97-59DA06E29486}|API_introducao\\API_introducao.csproj|solutionrelative:api_introducao\\api_introducao.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ExercicioController.cs",
+              "DocumentMoniker": "C:\\Users\\2024202060021\\source\\repos\\API_introducao\\API_introducao\\Controllers\\ExercicioController.cs",
+              "RelativeDocumentMoniker": "API_introducao\\Controllers\\ExercicioController.cs",
+              "ToolTip": "C:\\Users\\2024202060021\\source\\repos\\API_introducao\\API_introducao\\Controllers\\ExercicioController.cs",
+              "RelativeToolTip": "API_introducao\\Controllers\\ExercicioController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwB0AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T01:14:58.872Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Exercicio.cs",
+              "DocumentMoniker": "C:\\Users\\2024202060021\\source\\repos\\API_introducao\\API_introducao\\Models\\Exercicio.cs",
+              "RelativeDocumentMoniker": "API_introducao\\Models\\Exercicio.cs",
+              "ToolTip": "C:\\Users\\2024202060021\\source\\repos\\API_introducao\\API_introducao\\Models\\Exercicio.cs",
+              "RelativeToolTip": "API_introducao\\Models\\Exercicio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T01:09:01.023Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\2024202060021\\source\\repos\\API_introducao\\API_introducao\\appsettings.json",
+              "RelativeDocumentMoniker": "API_introducao\\appsettings.json",
+              "ToolTip": "C:\\Users\\2024202060021\\source\\repos\\API_introducao\\API_introducao\\appsettings.json",
+              "RelativeToolTip": "API_introducao\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-11T00:24:31.088Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "API_introducao.http",
+              "DocumentMoniker": "C:\\Users\\2024202060021\\source\\repos\\API_introducao\\API_introducao\\API_introducao.http",
+              "RelativeDocumentMoniker": "API_introducao\\API_introducao.http",
+              "ToolTip": "C:\\Users\\2024202060021\\source\\repos\\API_introducao\\API_introducao\\API_introducao.http",
+              "RelativeToolTip": "API_introducao\\API_introducao.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-12-11T00:24:27.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\2024202060021\\source\\repos\\API_introducao\\API_introducao\\Context\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "API_introducao\\Context\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\2024202060021\\source\\repos\\API_introducao\\API_introducao\\Context\\AppDbContext.cs",
+              "RelativeToolTip": "API_introducao\\Context\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T00:17:51.506Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PlanoController.cs",
+              "DocumentMoniker": "C:\\Users\\2024202060021\\source\\repos\\API_introducao\\API_introducao\\Controllers\\PlanoController.cs",
+              "RelativeDocumentMoniker": "API_introducao\\Controllers\\PlanoController.cs",
+              "ToolTip": "C:\\Users\\2024202060021\\source\\repos\\API_introducao\\API_introducao\\Controllers\\PlanoController.cs",
+              "RelativeToolTip": "API_introducao\\Controllers\\PlanoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T23:42:47.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Plano.cs",
+              "DocumentMoniker": "C:\\Users\\2024202060021\\source\\repos\\API_introducao\\API_introducao\\Models\\Plano.cs",
+              "RelativeDocumentMoniker": "API_introducao\\Models\\Plano.cs",
+              "ToolTip": "C:\\Users\\2024202060021\\source\\repos\\API_introducao\\API_introducao\\Models\\Plano.cs",
+              "RelativeToolTip": "API_introducao\\Models\\Plano.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T23:35:57.127Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\2024202060021\\source\\repos\\API_introducao\\API_introducao\\Program.cs",
+              "RelativeDocumentMoniker": "API_introducao\\Program.cs",
+              "ToolTip": "C:\\Users\\2024202060021\\source\\repos\\API_introducao\\API_introducao\\Program.cs",
+              "RelativeToolTip": "API_introducao\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T23:24:08.679Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
